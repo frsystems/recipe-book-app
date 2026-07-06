@@ -1,0 +1,16 @@
+# Node / frontend
+node_modules/
+dist/
+*.local
+.vite/
+
+# .NET / backend
+bin/
+obj/
+
+# Env / editor
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
